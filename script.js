@@ -203,4 +203,4 @@ closeButton.addEventListener("click", function () {
 });
 
 
-console.log("Welcome to my Tree Wish Project, done using the ")
+console.log("Welcome to my Tree Wish Project, done using the 2026 Hack Club Christmas Advent Tutorial! You can find the tutorial here: https://hackclub.com/advent/2026/day-7/ and the source code for this project here:")
